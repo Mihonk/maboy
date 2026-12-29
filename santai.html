@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Santai | Mihonk</title>
+<meta name="description" content="Jam, kalender, dan game ular.">
+<meta property="og:title" content="Santai | Mihonk">
+<meta property="og:description" content="Jam, kalender, dan game ular.">
+<meta property="og:image" content="https://wsrv.nl/?url=cdn.jsdelivr.net/gh/Mihonk/Logo@master/mihonk1.svg&w=1200&h=630&fit=contain&cbg=white&output=png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/images/ikon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/dasar.css">
+<link rel="stylesheet" href="assets/css/komponen.css">
+<link rel="stylesheet" href="assets/css/halaman.css">
+<script type="module" src="assets/js/halaman/santai.js"></script>
+</head>
+<body>
+<main id="utama">
+<div class="judul-halaman"><h1>Santai dulu</h1><p>Istirahat sebentar.</p></div><div class="santai">
+<section class="panel"><svg id="sky" viewBox="0 0 320 150" role="img" aria-label="Langit dengan matahari yang bisa digeser">
+    <rect id="air" width="320" height="150"/>
+    <g id="stars" fill="#fff"><circle cx="30" cy="25" r="1.5"/><circle cx="90" cy="50" r="1"/><circle cx="160" cy="18" r="1.5"/><circle cx="230" cy="42" r="1"/><circle cx="290" cy="22" r="1.5"/></g>
+    <path d="M20 130Q160 -70 300 130" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 6"/>
+    <g id="orb"><circle id="ball" r="18" stroke="#111" stroke-width="3"/><g fill="#111"><circle cx="-6" cy="-3" r="2"/><circle cx="6" cy="-3" r="2"/></g><path d="M-7 5Q0 12 7 5" fill="none" stroke="#111" stroke-width="2"/></g>
+    <path id="bukit" d="M0 150V125Q70 100 140 128T320 118V150Z" stroke="#111" stroke-width="3"/>
+  </svg><div class="ticker"><span id="greet"></span></div><label for="hour">Geser matahari atau penggeser ini</label><input id="hour" type="range" min="0" max="23.75" step="0.25"><div class="baris"><button type="button" id="live">Ikuti waktu asli</button></div></section>
+<section class="panel"><h2>Jam</h2><svg id="clock" viewBox="-60 -60 120 120" role="button" tabindex="0" aria-label="Jam analog, ketuk untuk ganti format">
+    <circle r="56" fill="none" stroke="#111" stroke-width="5"/><g id="ticks" stroke="currentColor" stroke-width="3"></g>
+    <path id="h" d="M0 0V-28" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    <path id="m" d="M0 0V-42" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    <path id="s" d="M0 8V-46" stroke="#ff4d4d" stroke-width="2"/>
+  </svg><div id="digital"></div><small>Ketuk jam untuk ganti format 12/24</small></section>
+<section class="panel"><h2>Kalender</h2><div class="baris"><button type="button" id="prev" aria-label="Bulan sebelumnya">◀</button><b id="month"></b><button type="button" id="next" aria-label="Bulan berikutnya">▶</button></div><div id="cal"></div><p id="picked"></p></section>
+<section class="panel" id="arena"><h2>Anaconda</h2><div class="baris"><span>Skor <b id="score">0</b></span><span>Terbaik <b id="best">0</b></span></div><canvas id="game" width="320" height="320" tabindex="0" aria-label="Papan permainan ular. Geser untuk belok, ketuk untuk jeda"></canvas><p id="hint" role="status"></p><div class="pad"><button type="button" class="u" data-d="0,-1" aria-label="Atas">▲</button><button type="button" class="l" data-d="-1,0" aria-label="Kiri">◀</button><button type="button" class="utama" id="play">Mulai</button><button type="button" class="r" data-d="1,0" aria-label="Kanan">▶</button><button type="button" class="d" data-d="0,1" aria-label="Bawah">▼</button></div></section>
+</div>
+</main>
+<noscript><p class="info">Aktifkan JavaScript untuk melihat isi situs.</p></noscript>
+</body>
+</html>

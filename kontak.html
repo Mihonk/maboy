@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Kontak | Mihonk</title>
+<meta name="description" content="Ajukan proyek atau sekadar menyapa.">
+<meta property="og:title" content="Kontak | Mihonk">
+<meta property="og:description" content="Ajukan proyek atau sekadar menyapa.">
+<meta property="og:image" content="https://wsrv.nl/?url=cdn.jsdelivr.net/gh/Mihonk/Logo@master/mihonk1.svg&w=1200&h=630&fit=contain&cbg=white&output=png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/images/ikon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/dasar.css">
+<link rel="stylesheet" href="assets/css/komponen.css">
+<link rel="stylesheet" href="assets/css/halaman.css">
+<script type="module" src="assets/js/halaman/kontak.js"></script>
+</head>
+<body>
+<main id="utama">
+<div class="judul-halaman"><h1>Kontak</h1><p>Ajukan sesuatu atau sekadar menyapa.</p></div><div class="dua-kolom">
+<section class="panel"><h2>Kirim pesan</h2>
+  <input id="a-nama" placeholder="Nama Anda" autocomplete="name" maxlength="80" aria-label="Nama Anda">
+  <select id="a-jenis" aria-label="Jenis pesan"><option>Pesan website</option><option>Kolaborasi</option><option>Pertanyaan</option><option>Lainnya</option></select>
+  <input id="a-kontak" placeholder="Nomor WhatsApp atau email Anda" maxlength="80" aria-label="Kontak Anda">
+  <textarea id="a-isi" rows="5" placeholder="Tulis pesan" maxlength="2000" aria-label="Pesan"></textarea><input id="jebakan" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="baris"><button type="button" id="kirim-kotak" class="utama" hidden>Kirim pesan</button><button type="button" id="kirim-wa">Lewat WhatsApp</button><button type="button" id="kirim-email">Lewat email</button></div>
+  <p id="a-status" role="status"></p>
+</section>
+<section class="panel"><h2>Buku tamu</h2><div id="komentar-halaman"></div></section></div>
+</main>
+<noscript><p class="info">Aktifkan JavaScript untuk melihat isi situs.</p></noscript>
+</body>
+</html>

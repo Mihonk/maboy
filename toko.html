@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Toko | Mihonk</title>
+<meta name="description" content="Jasa dan produk digital.">
+<meta property="og:title" content="Toko | Mihonk">
+<meta property="og:description" content="Jasa dan produk digital.">
+<meta property="og:image" content="https://wsrv.nl/?url=cdn.jsdelivr.net/gh/Mihonk/Logo@master/mihonk1.svg&w=1200&h=630&fit=contain&cbg=white&output=png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/images/ikon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/dasar.css">
+<link rel="stylesheet" href="assets/css/komponen.css">
+<link rel="stylesheet" href="assets/css/halaman.css">
+<script type="module" src="assets/js/halaman/toko.js"></script>
+</head>
+<body>
+<main id="utama">
+<div class="judul-halaman"><h1>Toko</h1><p>Jasa dan produk digital.</p></div><div class="dua-kolom toko">
+<div id="daftar-produk" class="grid"></div>
+<aside class="panel"><h2>Keranjang</h2><div id="keranjang"></div>
+  <div id="pemesan" hidden><input id="p-nama" placeholder="Nama Anda" autocomplete="name" maxlength="80" aria-label="Nama Anda"><input id="p-kontak" placeholder="Nomor WhatsApp atau email" maxlength="80" aria-label="Nomor WhatsApp atau email"><p><small>Nama dan kontak disimpan pemilik situs untuk memproses pesanan.</small></p><input id="jebakan" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="button" id="pesan-simpan">Kirim pesanan</button><p id="p-status" role="status"></p></div>
+</aside></div>
+</main>
+<noscript><p class="info">Aktifkan JavaScript untuk melihat isi situs.</p></noscript>
+</body>
+</html>

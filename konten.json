@@ -1,0 +1,50 @@
+{
+  "Proyek": [
+    {
+      "judul": "Contoh: Halaman pribadi",
+      "ket": "Matahari interaktif, jam, kalender, dan game.",
+      "stack": "HTML, CSS, JavaScript",
+      "demo": "santai.html",
+      "kode": "https://github.com/Mihonk",
+      "gambar": "assets/images/contoh-1.svg"
+    }
+  ],
+  "Galeri": [
+    {
+      "gambar": "assets/images/contoh-1.svg",
+      "judul": "Contoh karya 1",
+      "ket": "Ganti dengan gambar dan cerita Anda.",
+      "kategori": "Desain"
+    },
+    {
+      "gambar": "assets/images/contoh-2.svg",
+      "judul": "Contoh karya 2",
+      "ket": "Bisa poster, ilustrasi, atau foto.",
+      "kategori": "Ilustrasi"
+    }
+  ],
+  "Video": [],
+  "Artikel": [
+    {
+      "id": "halo-dunia",
+      "judul": "Halo, dunia",
+      "tanggal": "2026-12-26",
+      "tag": "Catatan",
+      "ringkas": "Artikel pertama dan cara menulis di situs ini."
+    }
+  ],
+  "Produk": [
+    {
+      "nama": "Contoh: Jasa landing page",
+      "harga": 250000,
+      "ket": "Satu halaman, responsif di HP.",
+      "gambar": "assets/images/contoh-1.svg"
+    },
+    {
+      "nama": "Contoh: Template portofolio",
+      "harga": 50000,
+      "ket": "File HTML, CSS, dan JS.",
+      "gambar": "assets/images/contoh-2.svg"
+    }
+  ]
+}
